@@ -1,0 +1,7 @@
+pyserial==3.5
+google-auth>=2.38,<3
+google-auth-oauthlib>=1.2,<2
+requests>=2.32.5,<3
+tzdata>=2025.2
+pystray==0.19.5; sys_platform == "win32"
+Pillow>=12,<13; sys_platform == "win32"

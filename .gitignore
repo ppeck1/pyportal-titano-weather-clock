@@ -1,6 +1,14 @@
 # Ignore secrets and credentials
 secrets.py
 settings.toml
+settings.json
+credentials.json
+token.json
+*-cache.json
+*.json.tmp
+.venv/
+captures/
+dist/
 
 # Ignore compiled or cached Python files
 __pycache__/

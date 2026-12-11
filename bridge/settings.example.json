@@ -1,0 +1,14 @@
+{
+  "port": null,
+  "device_id": "desk-titano",
+  "usb_serial_number": null,
+  "timezone": "Europe/London",
+  "calendars": ["primary"],
+  "busy_titles": false,
+  "latitude": 51.4779,
+  "longitude": 0.0,
+  "location": "Greenwich, UK",
+  "calendar_seconds": 60,
+  "weather_seconds": 600,
+  "clock_seconds": 30
+}
